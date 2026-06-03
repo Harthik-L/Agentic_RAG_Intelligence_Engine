@@ -1,0 +1,6 @@
+streamlit
+google-genai
+sentence-transformers
+qdrant-client
+pymupdf
+langchain-text-splitters
